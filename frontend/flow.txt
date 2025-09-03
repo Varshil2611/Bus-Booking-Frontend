@@ -1,0 +1,3 @@
+register > login > bus search > seat selection > confirmation > payment page > payment success
+
+currently i have stripe integration with react js properly with code bt now i want to integrate this creditcardform ui in paymentpage .
